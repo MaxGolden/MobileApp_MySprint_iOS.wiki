@@ -167,12 +167,17 @@ Find element by using the element "Coord"
 * 1. Method - `findByPoint_ScrollDown`
 <br /> Find elements by using the accessibility id and touch action or use point X, Y to scroll down and up
 
+### 5.2 ELEMENT FIND - Android
 
-### 5.2 Assert Fail
+
+### 5.3 Assert Fail
 Assert fail and back to the main for preparing the next test.
 
-### 5.3 Fail Message
+### 5.4 Fail Message
 Show the fail message to the allure result page.
+
+
+
 
 
 
