@@ -47,14 +47,131 @@ Android device simulator could be created by ANDROID STUDIO. (Video Attachment o
 #### iOS
 Download and install Xcode which includes the iOS device and versions of iOS.
 
-### LISTENERS
+### LISTENERS - TestNG
+Use Listeners can print info of test start, finish, pass and skip to let the tester know the status of the whole testing progress.
+
+#### Examples
+* 1. `onStart`
+```java
+    public void onStart(ITestContext iTestContext) {
+        System.out.println("LISTENER: onStart Test - " + iTestContext.getName());
+    }
+```
+When the test begin, the listener will print information.
+
+* 2. `onTestFailure`
+```java
+    public void onTestFailure(ITestResult iTestResult)
+    {
+        ITestContext context = iTestResult.getTestContext();
+        System.out.println("LISTENER: Test failed ... " + iTestResult.getName() + " --- " + context) ;
+    }
+```
+Listener will print information when test failed.
+
+### ALLURE Add Attachment
+The attachments can be shown in the result page
+* 1. Text attachment adding
+```java
+    @Attachment(value = "IMPORTANT Message", type = "text/plain")
+    public static String saveTextLog_Allure(String message) {
+        return message;
+    }
+```
+* 2. Screenshot attachment adding
+```java
+    @Attachment(value = "Auto Screenshot", type = "image/png")
+    public static byte[] saveScreenshotPNG_Allure(IOSDriver driver) {
+        return ((TakesScreenshot)driver).getScreenshotAs(OutputType.BYTES);
+    }
+```
+* 3. Video attachment adding
+```java
+    @Attachment(value = "Video Attachment", type = "video/mp4")
+    public static byte[] saveH264_Allure_Video(String videoClip) {
+        return Base64.decodeBase64(videoClip);
+    }
+```
 ### APP file using
-
-
+Put the files under the `app` folder for using
 
 ## Script class methods
 > Project - src - main - java - Util - iOS_Driver_Methods
 
-### ELEMENT FIND
-#### `
+### ELEMENT FIND - iOS
+Almost all the testing cases relate to the element finding and then do the tap, scroll, typing, etc. 
+
+#### `findElementByAccessibilityId` & `findElementsByAccessibilityId` APPIUM iOS Driver
+Find element by using the element "accessibility ID" if it has.
+* 1. Method - `findByAccessibilityID_Click`
+<br /> Click the element
+* 2. Method - `findByAccessibilityID_SendKey`
+<br /> Type in the element, usually the element is text box or field
+* 3. Method - `findByAccessibilityID_Clear`
+<br /> Clear the element
+* 4. Method - `findByAccessibilityID_GetText`
+<br /> Get text of the element
+* 5. Method - `findByAccessibilityID_Enable`
+<br /> Check the status of element is enable(true) or disable(false)
+* 6. Method - `findByAccessibilityID_Counts`
+<br /> Check how many elements with same accessibility id
+* 7. Method - `findByAccessibilityID_Exist`
+<br /> Check the element existence.
+
+#### `findElementByClassName` APPIUM iOS Driver
+Find element by using the element "type"
+* 1. Method - `findByClassType_Click`
+<br /> Click the element
+* 2. Method - `findByClassType_SendKey`
+<br /> Type in the element, usually the element is text box or field
+* 3. Method - `findByClassType_Clear`
+<br /> Clear the element
+* 4. Method - `findByClassType_Exist`
+<br /> Check the element existence.
+
+#### `findElementByName` APPIUM iOS Driver
+Find element by using the element "name"
+* 1. Method - `findByName_Click`
+<br /> Click the element
+* 2. Method - `findByName_SendKey`
+<br /> Type in the element, usually the element is text box or field
+* 3. Method - `findByName_Clear`
+<br /> Clear the element
+* 4. Method - `findByName_Exist`
+<br /> Check the element existence.
+
+#### `findElementById` APPIUM iOS Driver
+Find element by using the element "id"
+* 1. Method - `findByID_Click`
+<br /> Click the element
+* 2. Method - `findByID_SendKeys`
+<br /> Type in the element, usually the element is text box or field
+* 3. Method - `findByID_Exist`
+<br /> Check the element existence.
+
+#### `findElementByXPath` APPIUM iOS Driver
+Find element by using the element "Xpath"
+* 1. Method - `findByValueXpath_Click`
+<br /> Click the element
+* 2. Method - `findByValueXpath_Exist`
+<br /> Check the element existence.
+
+#### `TouchAction` APPIUM iOS Driver
+Find element by using the element "Coord"
+* 1. Method - `findByCoord_Click`
+<br /> Click the element
+
+#### `TouchAction` APPIUM iOS Driver Scroll Down
+* 1. Method - `findByPoint_ScrollDown`
+<br /> Find elements by using the accessibility id and touch action or use point X, Y to scroll down and up
+
+
+### Assert Fail
+Assert fail and back to the main for preparing the next test.
+
+### Fail Message
+Show the fail message to the allure result page.
+
+
+
 
