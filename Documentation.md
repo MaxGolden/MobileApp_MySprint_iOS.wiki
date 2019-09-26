@@ -169,6 +169,46 @@ Find element by using the element "Coord"
 
 ### 5.2 ELEMENT FIND - Android
 
+#### `findElementById` & `findElementsById` APPIUM Android Driver
+Find element by using the element "resource id" if it has.
+* 1. Method - `findByResourceID_Click`
+<br /> Click the element
+* 2. Method - `findByResourceID_SendKey`
+<br /> Type in the element, usually the element is text box or field
+* 3. Method - `findByResourceID_Clear`
+<br /> Clear the element
+* 4. Method - `findByResourceID_GetText`
+<br /> Get text of the element
+* 5. Method - `findByResourceID_Enable`
+<br /> Check the status of element is enable(true) or disable(false)
+* 6. Method - `findByResourceID_Counts`
+<br /> Check how many elements with same accessibility id
+* 7. Method - `findByResourceID_Exist`
+<br /> Check the element existence.
+
+#### `findElementsByClassName` APPIUM Android Driver
+Find element by using the element "name"
+* 1. Method - `findByClassType_Click`
+<br /> Click the element
+
+#### `findElementByAndroidUIAutomator` APPIUM iOS Driver
+Find element by using the element "text"
+* 1. Method - `findByAndroidUIAutomator_Click`
+<br /> Click the element
+* 2. Method - `findByAndroidUIAutomator_Exist`
+<br /> Check the element existence.
+* 3. Method - `findByAndroidUIAutomator_Counts`
+<br /> Check how many elements with same text
+
+#### `findElementByXPath` APPIUM Android Driver
+Find element by using the element "Xpath"
+* 1. Method - `findByValueXpath_Click`
+<br /> Click the element
+
+#### `TouchAction` APPIUM Android Driver
+Find element by using the element "Coord"
+* 1. Method - `findByCoord_Click`
+<br /> Click the element
 
 ### 5.3 Assert Fail
 Assert fail and back to the main for preparing the next test.
