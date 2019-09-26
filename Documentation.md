@@ -1,6 +1,6 @@
 # Sprint Mobile App Automation Test Documentation
 
-## Tools
+## 1. Tools
 
 * 1. Appium
 * 2. TestNG
@@ -11,7 +11,7 @@
 * 7. GITHUB
 * 8. Jenkins
 
-## MAVEN Dependencies
+## 2. MAVEN Dependencies
 ```
 testng 6.14.3        (TestNG)
 java-client 7.0.0    (Appium)
@@ -24,7 +24,7 @@ freemarker 2.3.28
 zip4j 1.3.2
 ```
 
-## Test case scripts folder structure
+## 3. Test case scripts folder structure
 ```
 Project
       - allure-results
@@ -38,16 +38,16 @@ Project
 	  - SPRCOM_XXXXX
 ```
 
-## Common setting
+## 4. Common setting
 
-### Simulator settings
-#### Android
+### 4.1 Simulator settings
+#### (1) Android
 Android device simulator could be created by ANDROID STUDIO. (Video Attachment only support 28+ version of the android device system)
 
-#### iOS
+#### (2) iOS
 Download and install Xcode which includes the iOS device and versions of iOS.
 
-### LISTENERS - TestNG
+### 4.2 LISTENERS - TestNG
 Use Listeners can print info of test start, finish, pass and skip to let the tester know the status of the whole testing progress.
 
 #### Examples
@@ -69,7 +69,7 @@ When the test begin, the listener will print information.
 ```
 Listener will print information when test failed.
 
-### ALLURE Add Attachment
+### 4.3 ALLURE Add Attachment
 The attachments can be shown in the result page
 * 1. Text attachment adding
 ```java
@@ -92,13 +92,15 @@ The attachments can be shown in the result page
         return Base64.decodeBase64(videoClip);
     }
 ```
-### APP file using
+### 4.4 APP file using
 Put the files under the `app` folder for using
 
-## Script class methods
+
+
+## 5. Script class methods
 > Project - src - main - java - Util - iOS_Driver_Methods
 
-### ELEMENT FIND - iOS
+### 5.1 ELEMENT FIND - iOS
 Almost all the testing cases relate to the element finding and then do the tap, scroll, typing, etc. 
 
 #### `findElementByAccessibilityId` & `findElementsByAccessibilityId` APPIUM iOS Driver
@@ -166,10 +168,10 @@ Find element by using the element "Coord"
 <br /> Find elements by using the accessibility id and touch action or use point X, Y to scroll down and up
 
 
-### Assert Fail
+### 5.2 Assert Fail
 Assert fail and back to the main for preparing the next test.
 
-### Fail Message
+### 5.3 Fail Message
 Show the fail message to the allure result page.
 
 
