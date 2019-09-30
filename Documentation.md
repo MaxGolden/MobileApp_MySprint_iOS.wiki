@@ -105,7 +105,7 @@ Almost all the testing cases relate to the element finding and then do the tap, 
 
 #### `findElementByAccessibilityId` & `findElementsByAccessibilityId` APPIUM iOS Driver
 Find element by using the element "accessibility ID" if it has.
-* 1. Method - `findByAccessibilityID_Click`
+* **1. Method -** `findByAccessibilityID_Click`
 <br /> Click the element
 * 2. Method - `findByAccessibilityID_SendKey`
 <br /> Type in the element, usually the element is text box or field
@@ -171,7 +171,7 @@ Find element by using the element "Coord"
 ***
 #### `List<AndroidElement>` APPIUM Android Driver
 Find element by using the element list based on text
-* 1. Method - `findByList_IndexClick`
+* **1. Method -** `findByList_IndexClick`
 <br /> Click the element based on the text
 
 Example:
@@ -180,7 +180,7 @@ findByList_IndexClick(30, "com.sprint.care.beta:id/action_btn", "add a new devic
 ```
 The code means it will take 30 seconds to find elements with resource id of "com.sprint.care.beta:id/action_btn". Then match the text (lower case) "add a new device" and tap the element.
 
-* 2. Method - `findByList_IndexClickMT3`
+* **2. Method -** `findByList_IndexClickMT3`
 <br />  Click the element based on the different text posibilities
 
 Example:
@@ -192,7 +192,7 @@ The code means it will take 10 seconds to find elements with resource id of "com
 ***
 #### `findElementById` & `findElementsById` APPIUM Android Driver
 Find element by using the element "resource id" if it has.
-* 1. Method - `findByResourceID_Click`
+* **1. Method -** `findByResourceID_Click`
 <br /> Click the element
 
 Example1:
@@ -207,7 +207,7 @@ findByResourceID_Click(10, "com.sprint.care.beta:id/action_btn", true, "Back ser
 ```
 The code means it will take 10 seconds to find and tap the element with resource id of "com.sprint.care.beta:id/action_btn". If element not found, the error dialog check will issue and take screenshot if there is any of them. Then let the case fail and back to the main page for next test case.
 
-* 2. Method - `findByResourceID_SendKey`
+* **2. Method -** `findByResourceID_SendKey`
 <br /> Type in the element, usually the element is text box or field
 
 Example:
@@ -216,7 +216,7 @@ findByResourceID_SendKey(10, "com.sprint.care.beta:id/action_btn", "Max");
 ```
 The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and send key " Max" to it.
 
-* 3. Method - `findByResourceID_Clear`
+* **3. Method -** `findByResourceID_Clear`
 <br /> Clear the element
 
 Example:
@@ -225,7 +225,7 @@ findByResourceID_Clear(10, "com.sprint.care.beta:id/action_btn");
 ```
 The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and clear its field value.
 
-* 4. Method - `findByResourceID_GetText`
+* **4. Method -** `findByResourceID_GetText`
 <br /> Get text of the element
 
 Example:
@@ -234,7 +234,7 @@ findByResourceID_GetText(10, "com.sprint.care.beta:id/action_btn");
 ```
 The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and get the text/value
 
-* 5. Method - `findByResourceID_Enable`
+* **5. Method -** `findByResourceID_Enable`
 <br /> Check the status of element is enable(true) or disable(false)
 
 Example:
@@ -243,7 +243,7 @@ findByResourceID_Enable(10, "com.sprint.care.beta:id/action_btn");
 ```
 The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and check the status.
 
-* 6. Method - `findByResourceID_Counts`
+* **6. Method -** `findByResourceID_Counts`
 <br /> Check how many elements with same accessibility id
 
 Example:
@@ -252,7 +252,7 @@ findByResourceID_Counts(10, "com.sprint.care.beta:id/action_btn");
 ```
 The code means it will take 10 seconds to find the elements with resource id of "com.sprint.care.beta:id/action_btn" and check the elements amount.
 
-* 7. Method - `findByResourceID_Exist`
+* **7. Method -** `findByResourceID_Exist`
 <br /> Check the element existence.
 
 Example:
@@ -263,7 +263,7 @@ The code means it will take 10 seconds to find the element with resource id of "
 ***
 #### `findElementsByClassName` APPIUM Android Driver
 Find element by using the element "name"
-* 1. Method - `findByClassType_Click`
+* **1. Method -** `findByClassType_Click`
 <br /> Click the element
 
 Example:
@@ -274,7 +274,7 @@ The code means it will take 10 seconds to find and tap the element with the name
 ***
 #### `findElementByAndroidUIAutomator` APPIUM iOS Driver
 Find element by using the element "text"
-* 1. Method - `findByAndroidUIAutomator_Click`
+* **1. Method -** `findByAndroidUIAutomator_Click`
 <br /> Click the element
 
 Example:
@@ -283,7 +283,7 @@ findByAndroidUIAutomator_Click(10, "text(\"Settings\")");
 ```
 The code means it will take 10 seconds to find and tap the element with the text of "text(\"Settings\")" by using Android UI Automator
 
-* 2. Method - `findByAndroidUIAutomator_Exist`
+* **2. Method -** `findByAndroidUIAutomator_Exist`
 <br /> Check the element existence.
 
 Example:
@@ -292,7 +292,7 @@ findByAndroidUIAutomator_Exist(10, "text(\"Settings\")");
 ```
 The code means it will take 10 seconds to find the element with the text of "text(\"Settings\")" by using Android UI Automator and check the existence.
 
-* 3. Method - `findByAndroidUIAutomator_Counts`
+* **3. Method -** `findByAndroidUIAutomator_Counts`
 <br /> Check how many elements with same text
 
 Example:
@@ -303,7 +303,7 @@ The code means it will take 10 seconds to find the elements with the text of "te
 
 #### `findElementByXPath` APPIUM Android Driver
 Find element by using the element "Xpath"
-* 1. Method - `findByValueXpath_Click`
+* **1. Method -** `findByValueXpath_Click`
 <br /> Click the element
 
 Example:
@@ -314,7 +314,7 @@ The code means it will take 10 seconds to find and tap the element with the text
 ***
 #### `TouchAction` APPIUM Android Driver
 Find element by using the element "Coord"
-* 1. Method - `findByCoord_Click`
+* **1. Method -** `findByCoord_Click`
 <br /> Click the element
 
 Example:
