@@ -168,48 +168,161 @@ Find element by using the element "Coord"
 <br /> Find elements by using the accessibility id and touch action or use point X, Y to scroll down and up
 
 ### 5.2 ELEMENT FIND - Android
+***
+#### `List<AndroidElement>` APPIUM Android Driver
+Find element by using the element list based on text
+* 1. Method - `findByList_IndexClick`
+<br /> Click the element based on the text
 
+Example:
+```java
+findByList_IndexClick(30, "com.sprint.care.beta:id/action_btn", "add a new device");
+```
+The code means it will take 30 seconds to find elements with resource id of "com.sprint.care.beta:id/action_btn". Then match the text (lower case) "add a new device" and tap the element.
+
+* 2. Method - `findByList_IndexClickMT3`
+<br />  Click the element based on the different text posibilities
+
+Example:
+```java
+findByList_IndexClick(10, "com.sprint.care.beta:id/action_btn", "upgrade your service", "upgrade now", "early upgrade");
+```
+The code means it will take 10 seconds to find elements with resource id of "com.sprint.care.beta:id/action_btn". Then match the text (lower case) "upgrade your service" or "upgrade now" or "early upgrade". And tap the element of matching
+
+***
 #### `findElementById` & `findElementsById` APPIUM Android Driver
 Find element by using the element "resource id" if it has.
 * 1. Method - `findByResourceID_Click`
 <br /> Click the element
+
+Example1:
+```java
+findByResourceID_Click(10, "com.sprint.care.beta:id/action_btn");
+```
+The code means it will take 10 seconds to find and tap the element with resource id of "com.sprint.care.beta:id/action_btn".
+
+Example2:
+```java
+findByResourceID_Click(10, "com.sprint.care.beta:id/action_btn", true, "Back server error");
+```
+The code means it will take 10 seconds to find and tap the element with resource id of "com.sprint.care.beta:id/action_btn". If element not found, the error dialog check will issue and take screenshot if there is any of them. Then let the case fail and back to the main page for next test case.
+
 * 2. Method - `findByResourceID_SendKey`
 <br /> Type in the element, usually the element is text box or field
+
+Example:
+```java
+findByResourceID_SendKey(10, "com.sprint.care.beta:id/action_btn", "Max");
+```
+The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and send key " Max" to it.
+
 * 3. Method - `findByResourceID_Clear`
 <br /> Clear the element
+
+Example:
+```java
+findByResourceID_Clear(10, "com.sprint.care.beta:id/action_btn");
+```
+The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and clear its field value.
+
 * 4. Method - `findByResourceID_GetText`
 <br /> Get text of the element
+
+Example:
+```java
+findByResourceID_GetText(10, "com.sprint.care.beta:id/action_btn");
+```
+The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and get the text/value
+
 * 5. Method - `findByResourceID_Enable`
 <br /> Check the status of element is enable(true) or disable(false)
+
+Example:
+```java
+findByResourceID_Enable(10, "com.sprint.care.beta:id/action_btn");
+```
+The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and check the status.
+
 * 6. Method - `findByResourceID_Counts`
 <br /> Check how many elements with same accessibility id
+
+Example:
+```java
+findByResourceID_Counts(10, "com.sprint.care.beta:id/action_btn");
+```
+The code means it will take 10 seconds to find the elements with resource id of "com.sprint.care.beta:id/action_btn" and check the elements amount.
+
 * 7. Method - `findByResourceID_Exist`
 <br /> Check the element existence.
 
+Example:
+```java
+findByResourceID_Exist(10, "com.sprint.care.beta:id/action_btn");
+```
+The code means it will take 10 seconds to find the element with resource id of "com.sprint.care.beta:id/action_btn" and check it exist or not.
+***
 #### `findElementsByClassName` APPIUM Android Driver
 Find element by using the element "name"
 * 1. Method - `findByClassType_Click`
 <br /> Click the element
 
+Example:
+```java
+findByClassType_Click(10, "Make a payment");
+```
+The code means it will take 10 seconds to find and tap the element with the name of "Make a payment".
+***
 #### `findElementByAndroidUIAutomator` APPIUM iOS Driver
 Find element by using the element "text"
 * 1. Method - `findByAndroidUIAutomator_Click`
 <br /> Click the element
+
+Example:
+```java
+findByAndroidUIAutomator_Click(10, "text(\"Settings\")");
+```
+The code means it will take 10 seconds to find and tap the element with the text of "text(\"Settings\")" by using Android UI Automator
+
 * 2. Method - `findByAndroidUIAutomator_Exist`
 <br /> Check the element existence.
+
+Example:
+```java
+findByAndroidUIAutomator_Exist(10, "text(\"Settings\")");
+```
+The code means it will take 10 seconds to find the element with the text of "text(\"Settings\")" by using Android UI Automator and check the existence.
+
 * 3. Method - `findByAndroidUIAutomator_Counts`
 <br /> Check how many elements with same text
+
+Example:
+```java
+findByAndroidUIAutomator_Counts(10, "text(\"Settings\")");
+```
+The code means it will take 10 seconds to find the elements with the text of "text(\"Settings\")" by using Android UI Automator and check the elements amount.
 
 #### `findElementByXPath` APPIUM Android Driver
 Find element by using the element "Xpath"
 * 1. Method - `findByValueXpath_Click`
 <br /> Click the element
 
+Example:
+```java
+findByValueXpath_Click(10, "text(\"Settings\")");
+```
+The code means it will take 10 seconds to find and tap the element with the text of "text(\"Settings\")" by using Xpath.
+***
 #### `TouchAction` APPIUM Android Driver
 Find element by using the element "Coord"
 * 1. Method - `findByCoord_Click`
 <br /> Click the element
 
+Example:
+```java
+findByCoord_Click("200", "400");
+```
+The code means it will find and tap the spot by using coordinate of x "200" and y "400".
+***
 ### 5.3 Assert Fail
 Assert fail and back to the main for preparing the next test.
 
