@@ -107,61 +107,204 @@ Almost all the testing cases relate to the element finding and then do the tap, 
 Find element by using the element "accessibility ID" if it has.
 * **1. Method -** `findByAccessibilityID_Click`
 <br /> Click the element
+
+Example:
+```java
+findByAccessibilityID_Click(30, "Make a payment");
+```
+The code means it will take 30 seconds to find element with accessibility id of "Make a payment".
+
 * 2. Method - `findByAccessibilityID_SendKey`
 <br /> Type in the element, usually the element is text box or field
+
+Example:
+```java
+findByAccessibilityID_SendKey(30, "ZIP", "66100");
+```
+The code means it will take 30 seconds to find element with accessibility id of "ZIP" and type in "66100".
+
 * 3. Method - `findByAccessibilityID_Clear`
 <br /> Clear the element
+
+Example:
+```java
+findByAccessibilityID_Clear(10, "ZIP");
+```
+The code means it will take 10 seconds to find element with accessibility id of "ZIP" and empty the text field.
+
 * 4. Method - `findByAccessibilityID_GetText`
 <br /> Get text of the element
+
+Example:
+```java
+findByAccessibilityID_GetText(10, "ZIP");
+```
+The code means it will take 10 seconds to find element with accessibility id of "ZIP" and get the content of the element.
+
 * 5. Method - `findByAccessibilityID_Enable`
 <br /> Check the status of element is enable(true) or disable(false)
+
+Example:
+```java
+findByAccessibilityID_Enable(10, "Cancel");
+```
+The code means it will take 10 seconds to find element with accessibility id of "Cancel" and check the element status.
+
 * 6. Method - `findByAccessibilityID_Counts`
 <br /> Check how many elements with same accessibility id
+
+Example:
+```java
+findByAccessibilityID_Counts(10, "Submit");
+```
+The code means it will take 10 seconds to find elements with accessibility id of "Cancel" and check the element amount.
+
+
 * 7. Method - `findByAccessibilityID_Exist`
 <br /> Check the element existence.
+
+Example:
+```java
+findByAccessibilityID_Exist(10, "Submit");
+```
+The code means it will take 10 seconds to find element with accessibility id of "Cancel" and check the element existence.
+
 
 #### `findElementByClassName` APPIUM iOS Driver
 Find element by using the element "type"
 * 1. Method - `findByClassType_Click`
 <br /> Click the element
+
+Example:
+```java
+findByClassType_Click(10, "XCUIElementTypeButton");
+```
+The code means it will take 10 seconds to find and click element with type of "XCUIElementTypeButton".
+
 * 2. Method - `findByClassType_SendKey`
 <br /> Type in the element, usually the element is text box or field
+
+Example:
+```java
+findByClassType_SendKey(10, "XCUIElementTypeOther", "113");
+```
+The code means it will take 10 seconds to find the element with type of "XCUIElementTypeButton" and type in "113".
+
 * 3. Method - `findByClassType_Clear`
 <br /> Clear the element
+
+Example:
+```java
+findByClassType_Clear(10, "XCUIElementTypeOther");
+```
+The code means it will take 10 seconds to find the element with type of "XCUIElementTypeButton" and empty the text field
+
 * 4. Method - `findByClassType_Exist`
 <br /> Check the element existence.
+
+Example:
+```java
+findByClassType_Exist(10, "XCUIElementTypeOther");
+```
+The code means it will take 10 seconds to find the element with type of "XCUIElementTypeButton" and check the element existence.
 
 #### `findElementByName` APPIUM iOS Driver
 Find element by using the element "name"
 * 1. Method - `findByName_Click`
 <br /> Click the element
+
+Example:
+```java
+findByName_Click(10, "make a payment");
+```
+The code means it will take 10 seconds to find and click the element with name of "make a payment".
+
 * 2. Method - `findByName_SendKey`
 <br /> Type in the element, usually the element is text box or field
+
+Example:
+```java
+findByName_SendKey(10, "ZIP", "66100");
+```
+The code means it will take 10 seconds to find the element with name of "ZIP" and type in "66100".
+
 * 3. Method - `findByName_Clear`
 <br /> Clear the element
+
+Example:
+```java
+findByName_Clear(10, "ZIP");
+```
+The code means it will take 10 seconds to find the element with name of "ZIP" and empty the text field.
+
 * 4. Method - `findByName_Exist`
 <br /> Check the element existence.
+
+Example:
+```java
+findByName_Exist(10, "ZIP");
+```
+The code means it will take 10 seconds to find the element with name of "ZIP" and check the element existence
 
 #### `findElementById` APPIUM iOS Driver
 Find element by using the element "id"
 * 1. Method - `findByID_Click`
 <br /> Click the element
+
+Example:
+```java
+findByID_Click(10, "OK");
+```
+The code means it will take 10 seconds to find and click the element with id of "OK".
+
 * 2. Method - `findByID_SendKeys`
 <br /> Type in the element, usually the element is text box or field
+
+Example:
+```java
+findByID_SendKeys(10, "ZIP", "66100");
+```
+The code means it will take 10 seconds to find the element with id of "ZIP" and type in "66100".
+
 * 3. Method - `findByID_Exist`
 <br /> Check the element existence.
+
+Example:
+```java
+findByID_Exist(10, "ZIP");
+```
+The code means it will take 10 seconds to find the element with id of "ZIP" and check the element existence.
 
 #### `findElementByXPath` APPIUM iOS Driver
 Find element by using the element "Xpath"
 * 1. Method - `findByValueXpath_Click`
 <br /> Click the element
+
+Example:
+```java
+findByValueXpath_Click(10, "//XCUIElementTypeButton[@text=\"Make a payment\"]");
+```
+The code means it will take 10 seconds to find and click the element with Xpath of "//XCUIElementTypeButton[@text=\"Make a payment\"]".
+
 * 2. Method - `findByValueXpath_Exist`
 <br /> Check the element existence.
+
+Example:
+```java
+findByValueXpath_Click(10, "//XCUIElementTypeButton[@text=\"Make a payment\"]");
+```
+The code means it will take 10 seconds to find the element with Xpath of "//XCUIElementTypeButton[@text=\"Make a payment\"]" and check the element existence.
 
 #### `TouchAction` APPIUM iOS Driver
 Find element by using the element "Coord"
 * 1. Method - `findByCoord_Click`
 <br /> Click the element
+
+Example:
+```java
+findByCoord_Click("200", "400");
+```
+The code means it clicks point of (200, 400).
 
 #### `TouchAction` APPIUM iOS Driver Scroll Down
 * 1. Method - `findByPoint_ScrollDown`
